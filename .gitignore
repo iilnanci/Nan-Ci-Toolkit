@@ -1,0 +1,16 @@
+build/
+app/build/
+*.apk
+local.properties
+*.jks
+*.keystore
+*.p12
+.idea/
+.gradle/
+captures/
+.externalNativeBuild/
+.cxx/
+META-INF/
+classes.jar
+.DS_Store
+Thumbs.db
